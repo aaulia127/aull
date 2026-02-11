@@ -1,0 +1,28 @@
+:root {
+  --pink: #ff5fa2;
+  --pink-soft: #ffe4ef;
+}
+
+body {
+  background-color: var(--pink-soft);
+  font-family: Arial, sans-serif;
+}
+
+button {
+  background: var(--pink);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+input, select {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ffb3d1;
+}
